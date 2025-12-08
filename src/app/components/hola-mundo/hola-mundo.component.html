@@ -1,0 +1,55 @@
+<main class="hola-container">
+  <div class="hola-content">
+    <div class="header-section">
+      <h1>Hola Mundo</h1>
+      <p class="subtitle">Aquí aprenderás como hacer tu primer programa en Angular</p>
+    </div>
+
+    <div class="content-sections">
+      <section class="section">
+        <h2>Crear el componente</h2>
+        <p>Con Angular CLI:</p>
+        <div class="code-block"><code>ng generate component hola-mundo --standalone</code></div>
+      </section>
+
+      <section class="section">
+        <h2>Ejecutar la app</h2>
+        <p>En la terminal, dentro de la carpeta del proyecto, ejecuta:</p>
+        <div class="code-block"><code>npm start</code> o <code>ng serve --port 4300</code></div>
+        <p>Verás que ya tienes una aplicación web operativa pero, no es un Hola Mundo. Estás viendo 
+            la aplicación web por defecto que crea Angular CLI. Ahora vamos a modificarla para que muestre nuestro mensaje de Hola Mundo.
+        </p>
+        </section>
+
+      <section class="section">
+        <h2>Plantilla</h2>
+        <p>En el archivo <code>hola-mundo.component.html</code> escribe:</p>
+        <div class="code-block"><code>&lt;h1&gt;Hola Mundo desde Angular!&lt;/h1&gt;</code></div>
+      </section>
+
+      <section class="section">
+        <h2>Cambiar apariencia</h2>
+        <p class="note">Por darle una apriencia minimamente bonita podemos alterar el app.css de la siguiente manera:</p>
+       <div class="code-block">
+  <pre><code>h1 &#123;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+    color: #333;
+    background: linear-gradient(90deg, #f7d9e3, #d9e8f7);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+&#125;</code></pre>
+</div>
+        </section>
+    </div>
+
+    <div class="navigation">
+      <button class="back-button" (click)="onBackClick()">← Atrás</button>
+      <button class="next-button" (click)="onNextClick()">Siguiente →</button>
+    </div>
+  </div>
+</main>
+
+<app-scroll-to-top></app-scroll-to-top>

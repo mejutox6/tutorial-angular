@@ -1,0 +1,152 @@
+<main class="installation-container">
+  <div class="installation-content">
+    <div class="header-section">
+      <h1>Instalación de Angular</h1>
+      <p class="subtitle">Prepara tu entorno de desarrollo para comenzar con Angular</p>
+    </div>
+
+    <div class="content-sections">
+      <section class="section">
+        <h2>Instalación de Node.js y npm</h2>
+        <p>Antes de instalar Angular CLI, necesitas tener Node.js y npm (Node Package Manager) instalados en tu máquina. npm se instala automáticamente junto con Node.js.</p>
+        
+        <h3>Pasos de instalación:</h3>
+        <ol>
+          <li>Visita la página oficial: <a href="https://nodejs.org" target="_blank">https://nodejs.org</a></li>
+          <li>Descarga la versión LTS (Long Term Support) recomendada</li>
+          <li>Ejecuta el instalador y sigue los pasos del asistente</li>
+          <li>Acepta los términos y condiciones</li>
+          <li>Elige la ruta de instalación por defecto</li>
+          <li>Completa la instalación</li>
+        </ol>
+
+        <h3>Verificación de la instalación:</h3>
+        <p>Abre una terminal (Cmd, PowerShell o Git Bash) y ejecuta:</p>
+        <div class="code-block">
+          <code>node --version</code>
+          <code>npm --version</code>
+        </div>
+        <p>Si ambos comandos muestran versiones, la instalación fue exitosa.</p>
+      </section>
+
+      <section class="section">
+        <h2>Instalación de Angular CLI</h2>
+        <p>Una vez que tengas Node.js y npm instalados, puedes instalar Angular CLI (Command Line Interface) globalmente en tu máquina.</p>
+        
+        <h3>Comando de instalación:</h3>
+        <div class="code-block">
+          <code>npm install -g @angular/cli</code>
+        </div>
+
+        <h3>Verificación:</h3>
+        <div class="code-block">
+          <code>ng version</code>
+        </div>
+
+        <h3>Crear un nuevo proyecto Angular:</h3>
+        <div class="code-block">
+          <code>ng new nombre-de-tu-proyecto</code>
+        </div>
+        <p>Este comando crea una carpeta con toda la estructura base de un proyecto Angular.</p>
+      </section>
+
+      <section class="section">
+        <h2>Estructura Básica de Carpetas de un Proyecto Angular</h2>
+        <p>Cuando creas un nuevo proyecto con Angular CLI, se genera la siguiente estructura:</p>
+        
+        <div class="folder-structure">
+          <ul>
+            <li><strong>src/</strong> - Código fuente de la aplicación
+              <ul>
+                <li><strong>app/</strong> - Componentes, servicios y módulos de la aplicación</li>
+                <li><strong>assets/</strong> - Imágenes, fuentes y otros recursos estáticos</li>
+                <li><strong>environments/</strong> - Configuración para diferentes entornos</li>
+                <li><strong>index.html</strong> - Archivo HTML principal</li>
+                <li><strong>main.ts</strong> - Punto de entrada de la aplicación</li>
+                <li><strong>styles.css</strong> - Estilos globales</li>
+              </ul>
+            </li>
+            <li><strong>node_modules/</strong> - Dependencias del proyecto</li>
+            <li><strong>angular.json</strong> - Configuración del proyecto Angular</li>
+            <li><strong>package.json</strong> - Dependencias y scripts npm</li>
+            <li><strong>package-lock.json</strong> - Versiones exactas de las dependencias</li>
+            <li><strong>tsconfig.json</strong> - Configuración de TypeScript</li>
+            <li><strong>.gitignore</strong> - Archivos ignorados por Git</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Variable de Entorno PATH</h2>
+        <p>La variable PATH permite que el sistema encuentre ejecutables desde cualquier directorio en la terminal. Si npm o node no funcionan después de instalar, necesitas configurar la variable PATH.</p>
+
+        <h3>En Windows:</h3>
+        <ol>
+          <li>Abre el Panel de Control → Sistema → Configuración avanzada del sistema</li>
+          <li>Haz clic en "Variables de entorno" en la parte inferior</li>
+          <li>En la sección "Variables del sistema", selecciona "Path" y haz clic en "Editar"</li>
+          <li>Haz clic en "Nuevo" y añade la ruta de instalación de Node.js:
+            <div class="code-block"><code>C:\Program Files\nodejs</code></div>
+          </li>
+          <li>Haz clic en Aceptar y reinicia la terminal</li>
+        </ol>
+
+        <h3>En Linux/Mac:</h3>
+        <p>Generalmente PATH se configura automáticamente durante la instalación. Si necesitas hacerlo manualmente:</p>
+        <ol>
+          <li>Abre la terminal y edita el archivo de configuración de tu shell:
+            <div class="code-block"><code>nano ~/.bashrc</code> o <code>nano ~/.zshrc</code></div>
+          </li>
+          <li>Añade al final del archivo:
+            <div class="code-block"><code>export PATH="$PATH:/usr/local/bin"</code></div>
+          </li>
+          <li>Guarda el archivo y ejecuta:
+            <div class="code-block"><code>source ~/.bashrc</code></div>
+          </li>
+        </ol>
+
+        <h3>Verificación:</h3>
+        <p>Abre una nueva terminal y ejecuta:</p>
+        <div class="code-block">
+          <code>node --version</code>
+        </div>
+        <p>Si aparece la versión, el PATH está correctamente configurado.</p>
+      </section>
+
+      <section class="section">
+        <h2>¿Hace falta Base de Datos?</h2>
+        <p>La respuesta depende del tipo de aplicación que vayas a crear, pero la respuesta rápida es que no,
+          Angular no necesita de una base de datos para crear una aplicación web.</p>
+
+        <h3>No necesitas Base de Datos si:</h3>
+        <ul>
+          <li>Estás desarrollando una aplicación estática o de contenido simple</li>
+          <li>Tu aplicación solo consume datos de APIs externas</li>
+          <li>Estás aprendiendo Angular y practicando con datos ficticios</li>
+          <li>Tu aplicación es un frontend que se conecta a un backend existente</li>
+        </ul>
+
+        <h3>Necesitas Base de Datos si:</h3>
+        <ul>
+          <li>Necesitas almacenar datos permanentes del usuario</li>
+          <li>Desarrollas un backend propio para tu aplicación Angular</li>
+          <li>Tienes datos complejos que necesitan relaciones y consultas</li>
+          <li>Requieres autenticación y gestión de sesiones</li>
+        </ul>
+
+        <p><strong>Recomendación:</strong> Para este tutorial, no es necesario base de datos. Te enfocamos en aprender Angular como frontend. Si necesitas backend, puedes aprenderlo después o integrar con Firebase para casos simples.</p>
+      </section>
+    </div>
+
+    <div class="navigation">
+      <button class="back-button" (click)="onBackClick()">
+        ← Atrás
+      </button>
+      <button class="next-button" (click)="onNextClick()">
+        Siguiente →
+      </button>
+    </div>
+  </div>
+</main>
+
+<app-scroll-to-top></app-scroll-to-top>

@@ -1,0 +1,92 @@
+<main class="utilizacion-container">
+  <div class="utilizacion-content">
+    <div class="header-section">
+      <h1>Utilización del Framework</h1>
+      <p class="subtitle">Conoce cómo funciona Angular internamente</p>
+    </div>
+
+    <div class="content-sections">
+      
+      <section class="section">
+        <h2>¿Sobre qué actúa el framework?</h2>
+        <p>Angular actúa directamente sobre el <strong>DOM (Document Object Model)</strong> del navegador. El DOM es la representación en árbol de los elementos HTML que componen la página web.</p>
+        <p>Cuando creas un componente en Angular, este genera automáticamente elementos HTML que se insertan en el DOM. Angular también proporciona un "Virtual DOM" que optimiza las actualizaciones, detectando cambios en los datos y actualizando solo las partes del DOM que han cambiado.</p>
+        <p>Además, Angular gestiona:</p>
+        <ul>
+          <li><strong>Binding de datos:</strong> Conexión bidireccional entre datos y vista</li>
+          <li><strong>Eventos:</strong> Manejo de clics, inputs, y otras interacciones del usuario</li>
+          <li><strong>Ciclo de vida:</strong> Hooks que se ejecutan en diferentes fases del componente</li>
+          <li><strong>Inyección de dependencias:</strong> Gestión de servicios y dependencias</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>¿Cómo se modifican los archivos?</h2>
+        <p>En un proyecto Angular típico, los archivos se organizan por componentes. Cada componente está formado por tres archivos principales:</p>
+        
+        <h3 class="subsection-title">1. Archivo TypeScript (.ts)</h3>
+        <p>Contiene la lógica del componente: propiedades, métodos y ciclo de vida.</p>
+
+        <div class="code-block">
+          <code>export class MiComponente &#123;<br/>  titulo = 'Hola';<br/>  mostrar() &#123; console.log(this.titulo); &#125;<br/>&#125;</code>
+        </div>
+
+        <h3 class="subsection-title">2. Archivo HTML (.html)</h3>
+        <p>Define la estructura visual del componente con templates de Angular.</p>
+
+        <div class="code-block">
+          <code>
+            &lt;div&gt;&#123;&#123; titulo &#125;&#125;&lt;/div&gt;<br/>
+            &lt;button (click)="mostrar()"&gt;Click&lt;/button&gt;
+          </code>
+        </div>
+
+        <h3 class="subsection-title">3. Archivo CSS (.css)</h3>
+        <p>Estilos específicos del componente.</p>
+
+        <div class="code-block">
+          <code>div &#123; color: blue; font-weight: bold; &#125;</code>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>¿Cómo se enlazan los archivos entre sí?</h2>
+        <p>Los archivos de un componente se enlazan mediante el decorador <code>@Component</code>:</p>
+        
+        <div class="code-block">
+          <code>
+            @Component(&#123; <br/>
+              &nbsp;&nbsp;selector: 'app-mi-componente',<br/>
+              &nbsp;&nbsp;templateUrl: './mi-componente.component.html',<br/>
+              &nbsp;&nbsp;styleUrls: ['./mi-componente.component.css']<br/>
+            &#125;)
+          </code>
+        </div>
+
+        <p><strong>Explicación:</strong></p>
+        <ul>
+          <li><code>selector:</code> Define cómo usar el componente en HTML (ej: &lt;app-mi-componente&gt;&lt;/app-mi-componente&gt;)</li>
+          <li><code>templateUrl:</code> Ruta al archivo HTML</li>
+          <li><code>styleUrls:</code> Ruta al archivo CSS (array obligatorio)</li>
+          <li><code>standalone: true:</code> Indica que el componente es independiente</li>
+        </ul>
+
+        <h3 class="subsection-title">Comunicación entre componentes</h3>
+        <p>Los componentes se comunican mediante:</p>
+        <ul>
+          <li><strong>@Input:</strong> Pasar datos del padre al hijo</li>
+          <li><strong>@Output:</strong> Emitir eventos del hijo al padre</li>
+          <li><strong>Servicios:</strong> Compartir datos entre componentes no relacionados</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <div class="navigation">
+      <button class="back-button" (click)="onBackClick()">← Atrás</button>
+      <button class="next-button" (click)="onNextClick()">Siguiente →</button>
+    </div>
+  </div>
+</main>
+
+<app-scroll-to-top></app-scroll-to-top>

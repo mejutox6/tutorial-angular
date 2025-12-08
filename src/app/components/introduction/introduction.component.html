@@ -1,0 +1,96 @@
+<main class="introduction-container">
+  <div class="introduction-content">
+    <div class="header-section">
+      <h1>Introducción a Angular</h1>
+      <p class="subtitle">Conoce los fundamentos del framework más poderoso para desarrollo web</p>
+    </div>
+
+    <div class="content-sections">
+      <section class="section">
+        <h2>¿Qué es Angular y para qué sirve?</h2>
+        <p>Angular es un framework de código abierto desarrollado y mantenido por Google para construir aplicaciones web modernas, escalables y de alto rendimiento. Sirve para crear interfaces de usuario dinámicas e interactivas utilizando TypeScript, componentes reutilizables y un modelo reactivo de datos.</p>
+        <p>Angular proporciona todas las herramientas necesarias para desarrollar desde aplicaciones web simples hasta sistemas empresariales complejos, con características como inyección de dependencias, routing integrado, formularios reactivos y comunicación con APIs.</p>
+      </section>
+
+      <section class="section">
+        <h2>Sobre qué lenguaje se apoya Angular</h2>
+        <p>Angular se apoya principalmente en <strong>TypeScript</strong>, un superconjunto de JavaScript que añade tipado estático, interfaces, decoradores y otras características avanzadas. TypeScript se compila a JavaScript estándar que puede ejecutarse en cualquier navegador.</p>
+        <p>Aunque Angular utiliza TypeScript como lenguaje principal, internamente también trabaja con HTML (para templates) y CSS (para estilos), haciendo que sea una solución integral para desarrollo web fullstack en el frontend.</p>
+      </section>
+
+      <section class="section">
+        <h2>Comparativa con otros Frameworks</h2>
+        <div class="table-container">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Framework</th>
+                <th>Lenguaje Principal</th>
+                <th>Curva de Aprendizaje</th>
+                <th>Aplicaciones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Angular</strong></td>
+                <td>TypeScript</td>
+                <td>Alta (Complejo)</td>
+                <td>Aplicaciones empresariales, SPAs grandes, sistemas complejos</td>
+              </tr>
+              <tr>
+                <td><strong>React</strong></td>
+                <td>JavaScript / JSX</td>
+                <td>Media (Moderada)</td>
+                <td>SPAs, aplicaciones interactivas, dashboards, componentes reutilizables</td>
+              </tr>
+              <tr>
+                <td><strong>Vue.js</strong></td>
+                <td>JavaScript</td>
+                <td>Baja (Fácil)</td>
+                <td>SPAs pequeñas y medianas, proyectos rápidos, prototipado</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>¿Qué aplicaciones tiene Angular?</h2>
+        <ul>
+          <li><strong>Aplicaciones Web de Empresa (SPA):</strong> Sistemas de gestión, CRM, ERP con interfaces complejas</li>
+          <li><strong>Dashboards y Análisis:</strong> Visualización de datos en tiempo real con gráficos interactivos</li>
+          <li><strong>Plataformas Colaborativas:</strong> Herramientas de comunicación, gestión de proyectos, documentos</li>
+          <li><strong>Aplicaciones Progresivas (PWA):</strong> Aplicaciones web que funcionan offline con características nativas</li>
+          <li><strong>Sistemas de Administración:</strong> Paneles de control, gestión de usuarios, permisos y configuraciones</li>
+          <li><strong>Plataformas E-commerce:</strong> Tiendas online con catálogos complejos y procesos de compra avanzados</li>
+          <li><strong>Aplicaciones Monolíticas Empresariales:</strong> Sistemas todo en uno con múltiples módulos integrados</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Prerrequisitos</h2>
+        <p>Antes de comenzar con Angular, necesitas tener conocimientos en:</p>
+        <ul>
+          <li><strong>HTML5:</strong> Estructura semántica de documentos web, formularios, atributos</li>
+          <li><strong>CSS3:</strong> Estilos, flexbox, grid, media queries, animaciones</li>
+          <li><strong>JavaScript ES6+:</strong> Variables, funciones, arrow functions, destructuring, spread operator</li>
+          <li><strong>TypeScript Básico:</strong> Tipos, interfaces, clases, decoradores</li>
+          <li><strong>Node.js y npm:</strong> Instalación de dependencias y ejecución de scripts</li>
+          <li><strong>Conceptos OOP:</strong> Clases, herencia, encapsulación, polimorfismo</li>
+          <li><strong>Async/Await y Promises:</strong> Operaciones asincrónicas y manejo de datos</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="navigation">
+      <button class="back-button" (click)="onBackClick()">
+        ← Atrás
+      </button>
+      <button class="next-button" (click)="onNextClick()">
+        Siguiente →
+      </button>
+    </div>
+  </div>
+</main>
+
+<app-scroll-to-top></app-scroll-to-top>
