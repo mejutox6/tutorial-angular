@@ -5,17 +5,18 @@ import { IntroductionComponent } from './components/introduction/introduction.co
 import { InstallationComponent } from './components/installation/installation.component';
 import { HolaMundoComponent } from './components/hola-mundo/hola-mundo.component';
 import { UtilizationComponent } from './components/utilization/utilization.component';
+import { ConclusionComponent } from './components/conclusion/conclusion.component';
 import { FinalComponent } from './components/final/final.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, WelcomeComponent, IntroductionComponent, InstallationComponent, HolaMundoComponent, UtilizationComponent, FinalComponent],
+  imports: [RouterOutlet, WelcomeComponent, IntroductionComponent, InstallationComponent, HolaMundoComponent, UtilizationComponent, ConclusionComponent, FinalComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
   protected readonly title = signal('tutorial-angular');
-  currentPage = signal<'welcome' | 'introduction' | 'installation' | 'hola' | 'utilizacion' | 'final'>('welcome');
+  currentPage = signal<'welcome' | 'introduction' | 'installation' | 'hola' | 'utilizacion' | 'conclusion' | 'final'>('welcome');
 
   constructor(private router: Router) {}
 
@@ -45,6 +46,11 @@ export class App {
 
   goToUtilizacion() {
     this.currentPage.set('utilizacion');
+    this.scrollToTop();
+  }
+
+  goToConclusion() {
+    this.currentPage.set('conclusion');
     this.scrollToTop();
   }
 

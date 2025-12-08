@@ -7,8 +7,31 @@
 
     <div class="content-sections">
       <section class="section">
+        <h2>IDE o editor de código</h2>
+        <p>Antes de comenzar con las instalaciones necesarias para nuestra aplicación Web es necesario tener un IDE o editor de código.</p>
+        <p> En este tutorial recomentadmos el uso de <strong>Visual Studio Code</strong> y recomendamos ciertas extensiones que pueden sernos útiles:</p>
+        
+        <h3>Extensiones recomendadas:</h3>
+        <ol>
+          <li><strong>Angular Lenguuage Service:</strong> Autocompletado de código y checkeo de errores.</li>
+          <li><strong>ESLint:</strong> Ayuda con los estilos y la consistencia de ellos en toda la aplicación.</li>
+          <li><strong>Prettier -  Code Formatter:</strong> Formateo automático de código al guardar.</li>
+          <li><strong>GitLens - Git supercharged:</strong> Ayuda a la hora de trabajar con GitHub.</li>
+          <li><strong>Path Intellisense:</strong> Autocompletado de rutas de archivos.</li>
+        </ol>
+
+        <h3>Verificación de la instalación:</h3>
+        <p>Abre una terminal (Cmd, PowerShell o Git Bash) y ejecuta:</p>
+        <div class="code-block">
+          <code>node --version</code>
+          <code>npm --version</code>
+        </div>
+        <p>Si ambos comandos muestran versiones, la instalación fue exitosa.</p>
+      </section>
+
+      <section class="section">
         <h2>Instalación de Node.js y npm</h2>
-        <p>Antes de instalar Angular CLI, necesitas tener Node.js y npm (Node Package Manager) instalados en tu máquina. npm se instala automáticamente junto con Node.js.</p>
+        <p>Antes de instalar Angular CLI, necesitas tener Node.js y npm (aunque otro gestor de paquetes como yaml también serviría) instalados en tu máquina. npm se instala automáticamente junto con Node.js.</p>
         
         <h3>Pasos de instalación:</h3>
         <ol>
@@ -74,11 +97,12 @@
             <li><strong>.gitignore</strong> - Archivos ignorados por Git</li>
           </ul>
         </div>
+        <p>Destacar que no todas las carpetas aquí mostradas son necesarias o se crean de manera automática. Esto es una aproximación a una aplicación Angular.</p>
       </section>
 
       <section class="section">
         <h2>Variable de Entorno PATH</h2>
-        <p>La variable PATH permite que el sistema encuentre ejecutables desde cualquier directorio en la terminal. Si npm o node no funcionan después de instalar, necesitas configurar la variable PATH.</p>
+        <p>La variable PATH permite que el sistema encuentre ejecutables desde cualquier directorio en la terminal. Si npm o node no funcionan después de instalar, es posible que necesites configurar la variable PATH.</p>
 
         <h3>En Windows:</h3>
         <ol>
@@ -92,7 +116,7 @@
         </ol>
 
         <h3>En Linux/Mac:</h3>
-        <p>Generalmente PATH se configura automáticamente durante la instalación. Si necesitas hacerlo manualmente:</p>
+        <p>Generalmente PATH se configura automáticamente durante la instalación si no has indicado lo contrario. Si por el contrario necesitas hacerlo manualmente:</p>
         <ol>
           <li>Abre la terminal y edita el archivo de configuración de tu shell:
             <div class="code-block"><code>nano ~/.bashrc</code> o <code>nano ~/.zshrc</code></div>
@@ -118,7 +142,7 @@
         <p>La respuesta depende del tipo de aplicación que vayas a crear, pero la respuesta rápida es que no,
           Angular no necesita de una base de datos para crear una aplicación web.</p>
 
-        <h3>No necesitas Base de Datos si:</h3>
+        <h3><strong>NO</strong> necesitas Base de Datos si:</h3>
         <ul>
           <li>Estás desarrollando una aplicación estática o de contenido simple</li>
           <li>Tu aplicación solo consume datos de APIs externas</li>
@@ -126,7 +150,7 @@
           <li>Tu aplicación es un frontend que se conecta a un backend existente</li>
         </ul>
 
-        <h3>Necesitas Base de Datos si:</h3>
+        <h3><strong>SÍ</strong> necesitas Base de Datos si:</h3>
         <ul>
           <li>Necesitas almacenar datos permanentes del usuario</li>
           <li>Desarrollas un backend propio para tu aplicación Angular</li>
@@ -134,7 +158,7 @@
           <li>Requieres autenticación y gestión de sesiones</li>
         </ul>
 
-        <p><strong>Recomendación:</strong> Para este tutorial, no es necesario base de datos. Te enfocamos en aprender Angular como frontend. Si necesitas backend, puedes aprenderlo después o integrar con Firebase para casos simples.</p>
+        <p><strong>Recomendación:</strong> Para este tutorial, no es necesario base de datos. El objetivo es aprender Angular como frontend. Si necesitas backend, puedes aprenderlo después o integrar con Firebase para casos simples.</p>
       </section>
     </div>
 

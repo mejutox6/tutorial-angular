@@ -7,7 +7,9 @@
 } @else if (currentPage() === 'hola') {
   <app-hola-mundo (navigateBack)="goToInstallation()" (navigateNext)="goToUtilizacion()"></app-hola-mundo>
 } @else if (currentPage() === 'utilizacion') {
-  <app-utilizacion (navigateBack)="goToHola()" (navigateNext)="goToFinal()"></app-utilizacion>
+  <app-utilizacion (navigateBack)="goToHola()" (navigateNext)="goToConclusion()"></app-utilizacion>
+} @else if (currentPage() === 'conclusion') {
+  <app-conclusion (navigateBack)="goToUtilizacion()" (navigateNext)="goToFinal()"></app-conclusion>
 } @else if (currentPage() === 'final') {
   <app-final (navigateHome)="goToWelcome()"></app-final>
 }
